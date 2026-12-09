@@ -8,4 +8,4 @@ diff --git a/debian/control b/debian/control
 -         proxmox-enterprise-support-keyring,
           proxmox-mini-journalreader (>= 1.7),
           proxmox-termproxy (>= 2.0.3),
-          proxmox-widget-toolkit (>= 5.2.1),
+          proxmox-widget-toolkit (>= 5.2.20),
